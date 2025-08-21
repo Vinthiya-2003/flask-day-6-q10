@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Available Courses</h3>
+<ul class="list-group">
+{% for c in courses %}
+  <li class="list-group-item d-flex justify-content-between">
+    {{ c.name }}
+    <a href="{{ url_for('enroll', course_id=c.id) }}" class="btn btn-sm btn-primary">Enroll</a>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

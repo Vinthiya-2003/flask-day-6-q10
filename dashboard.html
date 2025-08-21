@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Welcome, {{ name }}!</h3>
+<a href="{{ url_for('courses') }}" class="btn btn-success">View Courses</a>
+<a href="{{ url_for('history') }}" class="btn btn-info">My Enrollments</a>
+{% endblock %}

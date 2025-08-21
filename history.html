@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>My Enrollments</h3>
+<ul class="list-group">
+{% for e in enrollments %}
+  <li class="list-group-item">Course ID: {{ e.course_id }}</li>
+{% else %}
+  <li class="list-group-item">No enrollments yet.</li>
+{% endfor %}
+</ul>
+{% endblock %}
